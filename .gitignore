@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Secrets - NEVER commit these
+.env
+.env.local
+.env.production
+*.key
+*.pem
+wallet*.json
+
+# Database
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+
+# Logs
+logs/
+*.log
+
+# Reports (regenerate-able, contain trade data)
+reports/*.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Test artifacts
+test/.tmp/
+coverage/
+.nyc_output/
